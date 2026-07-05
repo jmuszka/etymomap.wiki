@@ -13,6 +13,9 @@ architecture-beta
     service backend(server)[Larynx] in server 
     service cache(database)[Cache] in data
     service graph(disk)[Graph DB] in data
+    service blogs(disk)[Blogs] in server
+
+    blogs:L -- R:backend
 
     junction c
     frontend:B -- T:c 
@@ -50,3 +53,9 @@ The caching layer stores ephemeral key-value pairs that map individual words to 
 Stack: `Neo4j`
 
 The heart of EtymoMap. This graph database holds all the semantic relations between the millions of words and ancestor words of the English language. Allows for efficient querying of directed acyclic graph representations of a word's etymological history.
+
+### Blogs
+
+Stack: `SQLite`
+
+Stores the blog posts with minimal performance footprint. Since blogs will very rarely be published, the performance of the quasi read-only database will not be impeded by the limitations of SQLite.
