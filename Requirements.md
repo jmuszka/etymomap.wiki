@@ -38,6 +38,10 @@ This page details the functional and non-functional requirements of EtymoMap, in
 
 #### 12. User can read informative blog-posts about various topics in linguistics. Such article topics may include:
 
+#### 13. User can read the latest academic linguistics publications.
+
+#### 14. Data sources must be transparently accredited.
+
 - History of the English Language
 
 - Overview of the International Phonetic Alphabet
