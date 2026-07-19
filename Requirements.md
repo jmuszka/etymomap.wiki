@@ -42,6 +42,8 @@ This page details the functional and non-functional requirements of EtymoMap, in
 
 #### 14. Data sources must be transparently accredited.
 
+#### 15. Get combined trees of multiple words (show shared history and divergence)
+
 - History of the English Language
 
 - Overview of the International Phonetic Alphabet
