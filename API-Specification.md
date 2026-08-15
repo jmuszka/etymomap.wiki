@@ -18,7 +18,14 @@ This document lists the name, purpose, request schema, and response schema of ea
 
 ### `GET /words/{word}/etymology`
 * **Description:** Fetches all etymological data for a specific word, including its complete language tree, historical ancestors, and related metadata.
-* **Response:** TBD
+* **Response Body (`application/json`):**
+```json
+{
+  "family": ["string"]
+  "geojson": ["FeatureCollection"]
+  "graph": ["Neo4jPath"]
+}
+```
 
 ### `GET /words/{word}/history`
 * **Description:** Returns a historical timeline and narrative paragraph detailing the evolution of a word.
