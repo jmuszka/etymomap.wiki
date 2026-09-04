@@ -18,31 +18,23 @@ This page details the functional and non-functional requirements of EtymoMap, in
 
 #### 6. User can view the IPA spelling of a word.
 
-#### 7. User can play daily or recurring linguistic games. These may include:
+#### 7. User can view a visualized timeline of the word's evolution.
 
-- Guess the language families of a word.
+#### 8. User can read about the history of word and how it entered the modern English lexicon.
 
-- Guess the word given its ancestors.
+#### 9. Semantic drift: user can see how the meaning of the word has shifted throughout history.
 
-- Guess the word given its etymology tree.
-
-#### 8. User can view a visualized timeline of the word's evolution.
-
-#### 9. User can read about the history of word and how it entered the modern English lexicon.
-
-#### 10. Semantic drift: user can see how the meaning of the word has shifted throughout history.
-
-#### 11. Sentence analysis: user can type an entire sentence and receive linguistic annotations.
+#### 10. Sentence analysis: user can type an entire sentence and receive linguistic annotations.
 
 - This could include cognate substitution, a feature where a user could opt to substitute words for similar words of different linguistic origins.
 
-#### 12. User can read informative blog-posts about various topics in linguistics. Such article topics may include:
+#### 11. User can read informative blog-posts about various topics in linguistics. Such article topics may include:
 
-#### 13. User can read the latest academic linguistics publications.
+#### 12. User can read the latest academic linguistics publications.
 
-#### 14. Data sources must be transparently accredited.
+#### 13. Data sources must be transparently accredited.
 
-#### 15. Get combined trees of multiple words (show shared history and divergence)
+#### 14. Get combined trees of multiple words (show shared history and divergence)
 
 - History of the English Language
 
@@ -60,11 +52,11 @@ This page details the functional and non-functional requirements of EtymoMap, in
 
 - Sound Laws: How Phonemes Shift Over Time
 
-#### 13. User can submit suggestions, bug reports, or questions through a feedback form.
+#### 15. User can submit suggestions, bug reports, or questions through a feedback form.
 
-#### 14. User can read a changelog.
+#### 16. User can read a changelog.
 
-#### 15. Advanced mode for academics, which would include rich features such as:
+#### 17. Advanced mode for academics, which would include rich features such as:
 
 - Computing sound change laws throughout a word's evolution
 
@@ -74,9 +66,9 @@ This page details the functional and non-functional requirements of EtymoMap, in
 
 - Search for historical word forms
 
-#### 16. User can search for a word by its phonetic spelling rather than its lexicographic spelling.
+#### 18. User can search for a word by its phonetic spelling rather than its lexicographic spelling.
 
-#### 17. Use of embedding spaces to provide rich computational-linguistic features.
+#### 19. Use of embedding spaces to provide rich computational-linguistic features.
 
 
 ## Non-functional requirements
